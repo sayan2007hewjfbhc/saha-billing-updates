@@ -1,0 +1,11 @@
+{
+  "version": "2.7.1",
+  "parts": [
+    "2.7.1/Saha-Billing-Setup-2.7.1.exe.part0",
+    "2.7.1/Saha-Billing-Setup-2.7.1.exe.part1"
+  ],
+  "sha256": "7f6c76fb500440ab67ca50ac098b115b8a9c7a0bd7a519600a51ef02d752188b",
+  "size": 107087865,
+  "notes": "Version 2.7.1\n- Automatic updates are switched on (updates come from GitHub)\n- Settings → About & updates shows the version and update status",
+  "date": "2026-12-09T10:55:58.736Z"
+}
