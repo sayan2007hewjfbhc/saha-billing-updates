@@ -1,8 +1,1 @@
-{
-  "version": "2.9.0",
-  "versionCode": 20900,
-  "apk": "Saha-Billing-2.9.0.apk",
-  "sha256": "b8602052234baf3b8db361b01c3d7e6cf63115445f63e6223c4c88bca3fe21e5",
-  "size": 16667821,
-  "notes": "Sync with all devices, cleaner phone layout, phone app updates itself."
-}
+{"version":"2.9.1","versionCode":20901,"apk":"Saha-Billing-2.9.1.apk","sha256":"75e71dae76b1921c7eeee71d273e0b90a38bc83e634262b7df67f7037a154419","size":16668678,"signed":"release","commit":"1672255a64ae9b10e04a36e91c230410e51249bd","date":"2026-12-09T16:29:30Z"}
