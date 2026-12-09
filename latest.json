@@ -1,11 +1,11 @@
 {
-  "version": "2.8.0",
+  "version": "2.9.0",
   "parts": [
-    "2.8.0/Saha-Billing-Setup-2.8.0.exe.part0",
-    "2.8.0/Saha-Billing-Setup-2.8.0.exe.part1"
+    "2.9.0/Saha-Billing-Setup-2.9.0.exe.part0",
+    "2.9.0/Saha-Billing-Setup-2.9.0.exe.part1"
   ],
-  "sha256": "edee0c4f0b668e987e465b4207dfa927fca6932479d07eb73e3997f7dfcd8af5",
-  "size": 107100379,
-  "notes": "Version 2.8.0\n- Every bill, item and customer now has an ID that is unique on every device (ready for phone + sync). Your data is moved automatically; the old copy is kept as a backup.\n- New: History & Recycle bin — every change is recorded; deleted things can be restored, edits can be undone.\n- New: \"Deleted … Undo\" bar for 10 seconds after deleting anything.\n- New: automatic daily backup file on this PC (last 30 days kept).",
-  "date": "2026-12-09T11:22:39.874Z"
+  "sha256": "276e55a9688ab5bc376b7e9305879b87ca48d76f1e177468d88f2759c0025608",
+  "size": 107137998,
+  "notes": "Version 2.9.0\n- NEW: Sync — sign in once on every device (Settings → Sync) and bills, items, customers, payments, repairs, stock and shop details stay the same on PC, laptop and phones, within seconds. Works offline; catches up when the internet is back.\n- Each device has its own bill series (PC: SSM/P-1, phone: SSM/M-1…) so numbers never clash.\n- Stock is worked out from all bills of all devices, so it is always right.\n- Sync light in the top bar (green = in sync).\n- Phone: cleaner layout — nothing under the status bar, 3D machine above the text, compact top bar; phone app updates itself.",
+  "date": "2026-12-09T15:44:59.299Z"
 }
