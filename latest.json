@@ -1,11 +1,11 @@
 {
-  "version": "2.9.0",
+  "version": "2.9.1",
   "parts": [
-    "2.9.0/Saha-Billing-Setup-2.9.0.exe.part0",
-    "2.9.0/Saha-Billing-Setup-2.9.0.exe.part1"
+    "2.9.1/Saha-Billing-Setup-2.9.1.exe.part0",
+    "2.9.1/Saha-Billing-Setup-2.9.1.exe.part1"
   ],
-  "sha256": "276e55a9688ab5bc376b7e9305879b87ca48d76f1e177468d88f2759c0025608",
-  "size": 107137998,
-  "notes": "Version 2.9.0\n- NEW: Sync — sign in once on every device (Settings → Sync) and bills, items, customers, payments, repairs, stock and shop details stay the same on PC, laptop and phones, within seconds. Works offline; catches up when the internet is back.\n- Each device has its own bill series (PC: SSM/P-1, phone: SSM/M-1…) so numbers never clash.\n- Stock is worked out from all bills of all devices, so it is always right.\n- Sync light in the top bar (green = in sync).\n- Phone: cleaner layout — nothing under the status bar, 3D machine above the text, compact top bar; phone app updates itself.",
-  "date": "2026-12-09T15:44:59.299Z"
+  "sha256": "fd7691403729017ef496911b5c844f5745be87755fe0cd64977df50c4f786ff4",
+  "size": 107188519,
+  "notes": "Version 2.9.1\n- Instant sync: a bill, item or delete made on one device now shows on the others in about a second (before: up to a minute). Uses a private, members-only live signal that carries no shop data.\n- Sync keeps working at full speed even when the window is minimised or behind other windows.\n- If the live link drops (bad internet), it reconnects by itself and checks every 10 seconds meanwhile.\n- Top bar: the sync light now says \"Live\" with a small green dot, and glows green with \"Updated\" when another device's change arrives.",
+  "date": "2026-12-09T16:24:30.371Z"
 }
