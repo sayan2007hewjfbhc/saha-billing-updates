@@ -1,11 +1,11 @@
 {
-  "version": "3.1.0",
+  "version": "3.1.1",
   "parts": [
-    "3.1.0/Saha-Billing-Setup-3.1.0.exe.part0",
-    "3.1.0/Saha-Billing-Setup-3.1.0.exe.part1"
+    "3.1.1/Saha-Billing-Setup-3.1.1.exe.part0",
+    "3.1.1/Saha-Billing-Setup-3.1.1.exe.part1"
   ],
-  "sha256": "6bc05e9d02cd08959869a4a3fe254e18dd660efa67275a7165c02b4d0042f086",
-  "size": 107317577,
-  "notes": "Version 3.1.0 — Saha AI\n- Saha AI: ask your shop in Hindi, Bengali or English, typed or spoken. \"Raj ka kitna baki hai?\", \"Aaj ki bikri?\", \"Kya khatam ho raha hai?\", \"Kaunsi machine ready hai?\", \"Sunita ko reminder bhejo\", \"Raj ko 3 oil ka bill banao, UPI se paid\". Answers come from your own data on this device, offline and free. Nothing is saved or sent until you tap the button.\n- On Home (top panel) and the new Ask AI button in the middle of the phone's bottom bar; on PC in the menu.\n- Optional free online AI for harder questions (Settings → Saha AI): Groq, Google Gemini, OpenRouter free plans, one after another when a daily limit runs out. Customers' names and phone numbers are hidden before anything is sent.\n- New opening screen: the Saha machine sewing in, clean gradient in your theme's colours.",
-  "date": "2026-12-10T11:33:18.388Z"
+  "sha256": "618e91b0e777dfceea7250331c06f8497382ce359bf05c55fc5844aae80218ec",
+  "size": 107276017,
+  "notes": "Version 3.1.1\n- Home looks as before: Saha AI now hides behind a small \"Ask AI\" button above the sales card; tap it and the AI box opens with an animation, tap Close to hide it.\n- Example questions are in a small \"Try asking\" drop-down instead of big buttons (Home and the Saha AI screen).",
+  "date": "2026-12-10T11:53:24.841Z"
 }
