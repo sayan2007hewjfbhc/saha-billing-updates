@@ -1,11 +1,11 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "parts": [
-    "3.0.0/Saha-Billing-Setup-3.0.0.exe.part0",
-    "3.0.0/Saha-Billing-Setup-3.0.0.exe.part1"
+    "3.0.1/Saha-Billing-Setup-3.0.1.exe.part0",
+    "3.0.1/Saha-Billing-Setup-3.0.1.exe.part1"
   ],
-  "sha256": "9f199d3071ced3b7eccd8e13a67e8aa12d992b6f4cfd415687a6304480fabbad",
-  "size": 107269994,
-  "notes": "Version 3.0.0 — the new look\n- Two looks in Settings → Appearance: Clean (new: teal by day, indigo at night) and Classic (the navy & gold look). Switch any time.\n- New Home: today's sales with your Saha machine, last-7-days chart, big buttons (New bill, Bill by voice, Repair job, Take payment), recent bills with Paid / Due, low stock and machines ready to hand over.\n- Saha sewing machine on Home and in Settings: a drawn one that matches the colours, or your machine pictures.\n- Search anything with Ctrl+K (bills, customers, phone numbers, items, repairs). Ctrl+N starts a new bill.\n- Soft sounds: bill saved, payment in, delete, undo, another device's change arriving (Settings → Appearance → Sounds).\n- Phone: Settings is now a simple list, cleaner top bar, bigger bottom bar, status bar matches the theme.",
-  "date": "2026-12-10T10:07:08.368Z"
+  "sha256": "9ce4b1ab47cdcab043cf0537d97e73525308876d8bbf23dd5d09592b292cabb8",
+  "size": 107286884,
+  "notes": "Version 3.0.1\n- Voice billing can be switched off completely: Settings → Voice. When off there is no mic on the bill screen, no \"Bill by voice\" on Home, F2 does nothing, and nothing downloads for voice. Turn it back on any time.",
+  "date": "2026-12-10T10:29:48.264Z"
 }
