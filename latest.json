@@ -1,11 +1,11 @@
 {
-  "version": "3.0.2",
+  "version": "3.1.0",
   "parts": [
-    "3.0.2/Saha-Billing-Setup-3.0.2.exe.part0",
-    "3.0.2/Saha-Billing-Setup-3.0.2.exe.part1"
+    "3.1.0/Saha-Billing-Setup-3.1.0.exe.part0",
+    "3.1.0/Saha-Billing-Setup-3.1.0.exe.part1"
   ],
-  "sha256": "02cd7e5c1e64ab3279d88aadb2b25474e8a12abeedc41d9a11c70c86250fbc2c",
-  "size": 107279391,
-  "notes": "Version 3.0.2\n- Reports → new Overview page: net sales, gross and net profit with margin, bills and average bill, money received by mode, dues — each compared with the period before (▲/▼ %).\n- Sales trend chart (this period vs the one before), money-in and expenses donuts, busy hours and busy days, best-selling items with profit and margin, top customers, sales by category, stock health (value, low/out, not sold in 90 days), repairs, profit summary, and plain-language highlights (best day, busiest hour, top seller…).\n- Print / save as PDF from the report.\n- Voice billing on/off switch (Settings → Voice) from 3.0.1.",
-  "date": "2026-12-10T10:42:48.557Z"
+  "sha256": "6bc05e9d02cd08959869a4a3fe254e18dd660efa67275a7165c02b4d0042f086",
+  "size": 107317577,
+  "notes": "Version 3.1.0 — Saha AI\n- Saha AI: ask your shop in Hindi, Bengali or English, typed or spoken. \"Raj ka kitna baki hai?\", \"Aaj ki bikri?\", \"Kya khatam ho raha hai?\", \"Kaunsi machine ready hai?\", \"Sunita ko reminder bhejo\", \"Raj ko 3 oil ka bill banao, UPI se paid\". Answers come from your own data on this device, offline and free. Nothing is saved or sent until you tap the button.\n- On Home (top panel) and the new Ask AI button in the middle of the phone's bottom bar; on PC in the menu.\n- Optional free online AI for harder questions (Settings → Saha AI): Groq, Google Gemini, OpenRouter free plans, one after another when a daily limit runs out. Customers' names and phone numbers are hidden before anything is sent.\n- New opening screen: the Saha machine sewing in, clean gradient in your theme's colours.",
+  "date": "2026-12-10T11:33:18.388Z"
 }
