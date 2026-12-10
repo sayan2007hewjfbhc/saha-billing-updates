@@ -1,11 +1,11 @@
 {
-  "version": "3.1.1",
+  "version": "3.1.2",
   "parts": [
-    "3.1.1/Saha-Billing-Setup-3.1.1.exe.part0",
-    "3.1.1/Saha-Billing-Setup-3.1.1.exe.part1"
+    "3.1.2/Saha-Billing-Setup-3.1.2.exe.part0",
+    "3.1.2/Saha-Billing-Setup-3.1.2.exe.part1"
   ],
-  "sha256": "618e91b0e777dfceea7250331c06f8497382ce359bf05c55fc5844aae80218ec",
-  "size": 107276017,
-  "notes": "Version 3.1.1\n- Home looks as before: Saha AI now hides behind a small \"Ask AI\" button above the sales card; tap it and the AI box opens with an animation, tap Close to hide it.\n- Example questions are in a small \"Try asking\" drop-down instead of big buttons (Home and the Saha AI screen).",
-  "date": "2026-12-10T11:53:24.841Z"
+  "sha256": "47baa8ed50c44c6145f0fb8fb67779c4dea76269d220a4d1304149d3ccefca95",
+  "size": 107290245,
+  "notes": "Version 3.1.2\n- Saha AI talks back: answers are spoken aloud (in Hindi when you ask in Hindi/Hinglish). Speaker button at the top turns voice replies off.\n- Talk button: tap once and speak; Saha AI answers aloud and listens again, hands-free. Stays quiet or Stop to end.\n- With the free online AI keys added, it can chat about anything briefly and remembers the conversation; names and phone numbers are still hidden before sending.",
+  "date": "2026-12-10T12:07:25.833Z"
 }
