@@ -1,11 +1,12 @@
 {
-  "version": "3.2.0",
+  "version": "4.0.0",
   "parts": [
-    "3.2.0/Saha-Billing-Setup-3.2.0.exe.part0",
-    "3.2.0/Saha-Billing-Setup-3.2.0.exe.part1"
+    "4.0.0/Saha-Billing-Setup-4.0.0.exe.part0",
+    "4.0.0/Saha-Billing-Setup-4.0.0.exe.part1"
   ],
-  "sha256": "f6c4832c0022c4354576fe0eb0713f60bd4dbde897ab599abe02fc000ebdb9cf",
-  "size": 107307592,
-  "notes": "Version 3.2.0\n- Quick sale: for a busy counter. Type only the amount (Cash or UPI, customer name optional) and press Save. It counts in today's sales, Reports and the Day book, does not touch stock, and is numbered Q-1, Q-2… so bill numbers stay in order. Button on Home, or press F4 on the PC.\n- Repair work: when a mechanic finishes a job, type the amount and tap his name. It counts in today's sales (numbered RW-1, RW-2…).\n- Repairs page: new \"Mechanics' work\" box shows each mechanic's total and jobs for the day (arrows for earlier days). Full repair jobs billed that day count for their mechanic too. The detailed repair form is unchanged.",
-  "date": "2026-12-26T16:14:43.656Z"
+  "sha256": "a9ba9218c23d013d816b3d9f6079054b2766a6a5fd2013f2f694830239283e9a",
+  "size": 107373291,
+  "notes": "Version 4.0.0 — Safe Shop\n- Your shop data is now locked with your own key before it goes online. The server only keeps scrambled text: nobody who breaks into it, or learns your password, can read it.\n- New phones and PCs must be approved on your own device (check the 6-digit code). Lost a phone? Remove it in Settings → Security.\n- Recovery key: write it down once (Settings → Security). Undo changes on the server up to 90 days.\n- App lock: a PIN when the app opens, and again after 1 hour without use.\n- Staff logins: Babu and helpers open the app with their own PIN and can do only what you allow. Entries show who made them.\n- Mechanic pay: his share % or daily wage, advances, and what is still to pay each week.\n- Close the day: count the cash; the app shows what should be there and sends a day summary on WhatsApp.\n- Machine ready message goes to the customer by itself. Machine passport: serial, warranty and free services for every machine sold. Weekly reminder list for customers who owe money.\n- Updates for the PC are now signed; the app refuses any update that is not from us.",
+  "date": "2026-12-26T21:10:40.932Z",
+  "sig": "hKb8bH7rP8HXYZlSz/ZvHLsRS6IJ+gpHkLEH3w4E3tXX313Kmq8/gjsxSbxKYM2HwnK14aJJJXqRMI4tqjwtDA=="
 }
