@@ -1,12 +1,12 @@
 {
-  "version": "4.0.0",
+  "version": "4.1.0",
   "parts": [
-    "4.0.0/Saha-Billing-Setup-4.0.0.exe.part0",
-    "4.0.0/Saha-Billing-Setup-4.0.0.exe.part1"
+    "4.1.0/Saha-Billing-Setup-4.1.0.exe.part0",
+    "4.1.0/Saha-Billing-Setup-4.1.0.exe.part1"
   ],
-  "sha256": "a9ba9218c23d013d816b3d9f6079054b2766a6a5fd2013f2f694830239283e9a",
-  "size": 107373291,
-  "notes": "Version 4.0.0 — Safe Shop\n- Your shop data is now locked with your own key before it goes online. The server only keeps scrambled text: nobody who breaks into it, or learns your password, can read it.\n- New phones and PCs must be approved on your own device (check the 6-digit code). Lost a phone? Remove it in Settings → Security.\n- Recovery key: write it down once (Settings → Security). Undo changes on the server up to 90 days.\n- App lock: a PIN when the app opens, and again after 1 hour without use.\n- Staff logins: Babu and helpers open the app with their own PIN and can do only what you allow. Entries show who made them.\n- Mechanic pay: his share % or daily wage, advances, and what is still to pay each week.\n- Close the day: count the cash; the app shows what should be there and sends a day summary on WhatsApp.\n- Machine ready message goes to the customer by itself. Machine passport: serial, warranty and free services for every machine sold. Weekly reminder list for customers who owe money.\n- Updates for the PC are now signed; the app refuses any update that is not from us.",
-  "date": "2026-12-26T21:10:40.932Z",
-  "sig": "hKb8bH7rP8HXYZlSz/ZvHLsRS6IJ+gpHkLEH3w4E3tXX313Kmq8/gjsxSbxKYM2HwnK14aJJJXqRMI4tqjwtDA=="
+  "sha256": "ac7d66afb6be6ee511721415df6976e380fa6b2ff823f19791bae1134598d3b3",
+  "size": 107321803,
+  "notes": "Version 4.1.0\n- Machine bill on A4: full customer details (address, town, PIN), machine serial number and warranty, a warranty card with the valid-till date and free service dates, and signatures. Prints on any A4 printer; on the phone it makes a PDF to share. Saved like every bill (synced, locked with your key, backed up).\n- Fingerprint unlock on the phone (Face ID / Touch ID on iPhone): tap your name at the top → Unlock with fingerprint.\n- iPhone: use Saha Billing as a web app (Settings → iPhone app & install). No App Store needed.\n- Phone Bluetooth printing: pair the thermal printer once in the phone's Bluetooth settings, then pick it in Settings → Printer. Works with classic and BLE printers.",
+  "date": "2026-12-26T22:29:57.624Z",
+  "sig": "t78Dm0stDpUVPJZj0e334KnKlTd7sfIiR4iJapShut6LRCpPhUrJU8lKmVfzAA1txVl0MckwBbZx8iG1WxYNBQ=="
 }
