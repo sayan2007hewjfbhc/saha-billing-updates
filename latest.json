@@ -1,11 +1,11 @@
 {
-  "version": "3.1.2",
+  "version": "3.2.0",
   "parts": [
-    "3.1.2/Saha-Billing-Setup-3.1.2.exe.part0",
-    "3.1.2/Saha-Billing-Setup-3.1.2.exe.part1"
+    "3.2.0/Saha-Billing-Setup-3.2.0.exe.part0",
+    "3.2.0/Saha-Billing-Setup-3.2.0.exe.part1"
   ],
-  "sha256": "47baa8ed50c44c6145f0fb8fb67779c4dea76269d220a4d1304149d3ccefca95",
-  "size": 107290245,
-  "notes": "Version 3.1.2\n- Saha AI talks back: answers are spoken aloud (in Hindi when you ask in Hindi/Hinglish). Speaker button at the top turns voice replies off.\n- Talk button: tap once and speak; Saha AI answers aloud and listens again, hands-free. Stays quiet or Stop to end.\n- With the free online AI keys added, it can chat about anything briefly and remembers the conversation; names and phone numbers are still hidden before sending.",
-  "date": "2026-12-10T12:07:25.833Z"
+  "sha256": "f6c4832c0022c4354576fe0eb0713f60bd4dbde897ab599abe02fc000ebdb9cf",
+  "size": 107307592,
+  "notes": "Version 3.2.0\n- Quick sale: for a busy counter. Type only the amount (Cash or UPI, customer name optional) and press Save. It counts in today's sales, Reports and the Day book, does not touch stock, and is numbered Q-1, Q-2… so bill numbers stay in order. Button on Home, or press F4 on the PC.\n- Repair work: when a mechanic finishes a job, type the amount and tap his name. It counts in today's sales (numbered RW-1, RW-2…).\n- Repairs page: new \"Mechanics' work\" box shows each mechanic's total and jobs for the day (arrows for earlier days). Full repair jobs billed that day count for their mechanic too. The detailed repair form is unchanged.",
+  "date": "2026-12-26T16:14:43.656Z"
 }
